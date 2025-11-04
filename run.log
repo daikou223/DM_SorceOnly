@@ -1,0 +1,3457 @@
+          12  start
+     4         0         0         8     
+ UP_NUM =            6
+ HamilSize          924
+ created state
+ created reststate
+ start raily
+ 
+ debugParsent:   9.23999978E-05
+ attenuation  0.307137877    
+ Current UP_NUM =            6
+ number           1
+ Enegy is -0.451882988    
+ norm    2.13073826    
+ deltaNabla  -1.50298616E+13
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   9.23999978E-05
+ attenuation   1.02040145E-08
+ Current UP_NUM =            6
+ number         821
+ Enegy is  -5.62273645    
+ norm    8.67316828E-07
+ deltaNabla   0.00000000    
+ alpha:   5.9604644775390625E-008
+         821
+ enegys:   0.00000000       0.00000000       0.00000000       0.00000000       0.00000000      -5.62273645       0.00000000       0.00000000       0.00000000       0.00000000       0.00000000       0.00000000    
+ start SQ
+            (0.311771095,0.00000000)           (-0.153588250,0.00000000)           (-0.153588295,0.00000000)           (-0.153588265,0.00000000)            (0.326847196,0.00000000)           (-0.142672837,0.00000000)           (-0.153588265,0.00000000)           (-0.142672852,0.00000000)            (0.326847166,0.00000000)
+       (0.474512011,1.074701548E-03)
+          15  start
+     4         2         0        10     
+ UP_NUM =            7
+ HamilSize         6435
+ created state
+ created reststate
+ start raily
+ 
+ debugParsent:   6.43500010E-04
+ attenuation  0.247811794    
+ Current UP_NUM =            7
+ number           1
+ Enegy is -0.495826900    
+ norm    2.35322046    
+ deltaNabla  -2.35321951    
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   6.43500010E-04
+ attenuation   8.21468582E-09
+ Current UP_NUM =            7
+ number         670
+ Enegy is  -6.93691492    
+ norm    1.29061209E-05
+ deltaNabla   0.00000000    
+ alpha:   5.9604644775390625E-008
+         670
+ enegys:   1.05433463E-35   4.50937846E-41   1.05433463E-35   4.50937846E-41   0.00000000       0.00000000      -6.93691492       0.00000000       1.05433234E-35   4.50937846E-41   1.05433234E-35   4.50937846E-41   0.00000000       0.00000000       0.00000000    
+ start SQ
+            (0.261514634,0.00000000)           (-0.129226610,0.00000000)           (-0.129226223,0.00000000)           (-0.129226327,0.00000000)            (0.281418324,0.00000000)           (-0.125024289,0.00000000)           (-0.129226342,0.00000000)           (-0.125024274,0.00000000)            (0.281418115,0.00000000)
+      (0.405326724,-1.198379323E-03)
+          18  start
+     6         0         2         8     
+ UP_NUM =            9
+ HamilSize        48620
+ created state
+ created reststate
+ start raily
+ 
+ debugParsent:   4.86199977E-03
+ attenuation  0.208107218    
+ Current UP_NUM =            9
+ number           1
+ Enegy is -0.520653844    
+ norm    2.59804797    
+ deltaNabla  -2.59803510    
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   4.86199977E-03
+ attenuation  0.114920229    
+ Current UP_NUM =            9
+ number         137
+ Enegy is  -8.31359959    
+ norm    4.83454876E-02
+ deltaNabla   8.94833356E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   4.86199977E-03
+ attenuation  0.114866346    
+ Current UP_NUM =            9
+ number         363
+ Enegy is  -8.32176304    
+ norm    2.67693307E-03
+ deltaNabla   2.83238478E-05
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   4.86199977E-03
+ attenuation  0.114866272    
+ Current UP_NUM =            9
+ number         428
+ Enegy is  -8.32177448    
+ norm    1.36042421E-03
+ deltaNabla   1.38789183E-05
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   4.86199977E-03
+ attenuation   1.09545176E-07
+ Current UP_NUM =            9
+ number         783
+ Enegy is  -8.32174873    
+ norm    6.17169235E-06
+ deltaNabla   0.00000000    
+ alpha:   9.5367431640625000E-007
+ 
+ debugParsent:   4.86199977E-03
+ attenuation   6.84657353E-09
+ Current UP_NUM =            9
+ number         787
+ Enegy is  -8.32174873    
+ norm    6.17169235E-06
+ deltaNabla   0.00000000    
+ alpha:   5.9604644775390625E-008
+         787
+ enegys:   1.05433578E-35   4.50937846E-41   7.00682402E-03   3.14423349E-41   0.00000000       0.00000000       9.80908925E-45   0.00000000      -8.32174873       0.00000000       3.42268139E-35   4.59149455E-41   0.00000000       0.00000000       0.00000000       9.80908925E-45   0.00000000       0.00000000    
+ start SQ
+            (0.246850386,0.00000000)           (-0.117678665,0.00000000)           (-0.116765358,0.00000000)           (-0.117678709,0.00000000)            (0.240603164,0.00000000)           (-0.110699371,0.00000000)           (-0.116765827,0.00000000)           (-0.110699750,0.00000000)            (0.239460409,0.00000000)
+      (0.360550493,-3.110833466E-03)
+          21  start
+     6         2         2        10     
+ UP_NUM =           10
+ HamilSize       352716
+ created state
+ created reststate
+ start raily
+ 
+ debugParsent:   3.52715999E-02
+ attenuation  0.180013835    
+ Current UP_NUM =           10
+ number           1
+ Enegy is -0.505516887    
+ norm    2.80756783    
+ deltaNabla  -2.80756164    
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   3.52715999E-02
+ attenuation  0.104667872    
+ Current UP_NUM =           10
+ number          13
+ Enegy is  -8.50331974    
+ norm   0.708229125    
+ deltaNabla   7.16775060E-02
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   3.52715999E-02
+ attenuation   7.81512063E-04
+ Current UP_NUM =           10
+ number          75
+ Enegy is  -9.38855267    
+ norm   0.133336797    
+ deltaNabla  -2.56299973E-06
+ alpha:   7.8125000000000000E-003
+ 
+ debugParsent:   3.52715999E-02
+ attenuation   5.96244654E-09
+ Current UP_NUM =           10
+ number         104
+ Enegy is  -9.38861179    
+ norm   0.133339584    
+ deltaNabla  -1.49011612E-08
+ alpha:   5.9604644775390625E-008
+         104
+ enegys:   1.05433578E-35   4.50937846E-41   7.00682402E-03   3.14423349E-41   0.00000000       0.00000000       9.80908925E-45   0.00000000       9.80908925E-45  -9.38861179       3.42268139E-35   4.59149455E-41   0.00000000       0.00000000       0.00000000       9.80908925E-45   0.00000000       0.00000000       0.00000000       0.00000000       0.00000000    
+ start SQ
+            (0.160531610,0.00000000)       (-7.678223401E-02,0.00000000)       (-7.525540143E-02,0.00000000)       (-7.679195702E-02,0.00000000)            (0.158920839,0.00000000)       (-7.387395948E-02,0.00000000)       (-7.524770498E-02,0.00000000)       (-7.387091219E-02,0.00000000)            (0.159434333,0.00000000)
+       (0.235026538,3.468081355E-03)
+          24  start
+     4         4        -8         8     
+ UP_NUM =           12
+ HamilSize      2704156
+ created state
+ created reststate
+ start raily
+ 
+ debugParsent:  0.270415604    
+ attenuation  0.158167392    
+ Current UP_NUM =           12
+ number           1
+ Enegy is -0.525129676    
+ norm    3.00893760    
+ deltaNabla  -2.87559795    
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:  0.270415604    
+ attenuation  0.133586138    
+ Current UP_NUM =           12
+ number           2
+ Enegy is  -2.85191250    
+ norm    2.54817367    
+ deltaNabla  0.460763931    
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:  0.270415604    
+ attenuation   8.86129364E-02
+ Current UP_NUM =           12
+ number          30
+ Enegy is  -10.4503670    
+ norm   0.331481516    
+ deltaNabla   1.29356682E-02
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:  0.270415604    
+ attenuation   8.84685218E-02
+ Current UP_NUM =           12
+ number          32
+ Enegy is  -10.4872093    
+ norm   0.308218718    
+ deltaNabla   1.12295151E-02
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:  0.270415604    
+ attenuation   8.82367864E-02
+ Current UP_NUM =           12
+ number          36
+ Enegy is  -10.5465813    
+ norm   0.270205677    
+ deltaNabla   8.58113170E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:  0.270415604    
+ attenuation   8.79099444E-02
+ Current UP_NUM =           12
+ number          44
+ Enegy is  -10.6308537    
+ norm   0.218818605    
+ deltaNabla   4.97937202E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:  0.270415604    
+ attenuation   8.78471807E-02
+ Current UP_NUM =           12
+ number          46
+ Enegy is  -10.6471071    
+ norm   0.209904656    
+ deltaNabla   4.28551435E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:  0.270415604    
+ attenuation   8.77627730E-02
+ Current UP_NUM =           12
+ number          49
+ Enegy is  -10.6690044    
+ norm   0.198888958    
+ deltaNabla   3.37426364E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:  0.270415604    
+ attenuation   8.76358077E-02
+ Current UP_NUM =           12
+ number          54
+ Enegy is  -10.7020206    
+ norm   0.185693860    
+ deltaNabla   2.18258798E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:  0.270415604    
+ attenuation   8.75244960E-02
+ Current UP_NUM =           12
+ number          59
+ Enegy is  -10.7310438    
+ norm   0.177426815    
+ deltaNabla   1.34575367E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:  0.270415604    
+ attenuation   8.75043273E-02
+ Current UP_NUM =           12
+ number          60
+ Enegy is  -10.7363119    
+ norm   0.176216081    
+ deltaNabla   1.21073425E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:  0.270415604    
+ attenuation   8.74836668E-02
+ Current UP_NUM =           12
+ number          61
+ Enegy is  -10.7417088    
+ norm   0.175108865    
+ deltaNabla   1.10721588E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:  0.270415604    
+ attenuation   8.74227509E-02
+ Current UP_NUM =           12
+ number          64
+ Enegy is  -10.7576380    
+ norm   0.172366068    
+ deltaNabla   8.35046172E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:  0.270415604    
+ attenuation   8.73645619E-02
+ Current UP_NUM =           12
+ number          67
+ Enegy is  -10.7728758    
+ norm   0.170279145    
+ deltaNabla   6.42254949E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:  0.270415604    
+ attenuation   8.73252526E-02
+ Current UP_NUM =           12
+ number          69
+ Enegy is  -10.7831802    
+ norm   0.169104755    
+ deltaNabla   5.80370426E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:  0.270415604    
+ attenuation   8.72330666E-02
+ Current UP_NUM =           12
+ number          74
+ Enegy is  -10.8073835    
+ norm   0.166492954    
+ deltaNabla   5.19394875E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:  0.270415604    
+ attenuation   8.72163475E-02
+ Current UP_NUM =           12
+ number          75
+ Enegy is  -10.8117800    
+ norm   0.165974408    
+ deltaNabla   5.18545508E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:  0.270415604    
+ attenuation   8.71430486E-02
+ Current UP_NUM =           12
+ number          79
+ Enegy is  -10.8310680    
+ norm   0.163615867    
+ deltaNabla   6.35191798E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:  0.270415604    
+ attenuation   8.71097371E-02
+ Current UP_NUM =           12
+ number          81
+ Enegy is  -10.8398438    
+ norm   0.162260830    
+ deltaNabla   7.02440739E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:  0.270415604    
+ attenuation   8.70910734E-02
+ Current UP_NUM =           12
+ number          82
+ Enegy is  -10.8447647    
+ norm   0.161500990    
+ deltaNabla   7.59840012E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:  0.270415604    
+ attenuation   8.70562121E-02
+ Current UP_NUM =           12
+ number          84
+ Enegy is  -10.8539610    
+ norm   0.159864232    
+ deltaNabla   8.36372375E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:  0.270415604    
+ attenuation   8.69909227E-02
+ Current UP_NUM =           12
+ number          88
+ Enegy is  -10.8712025    
+ norm   0.156017542    
+ deltaNabla   1.04683638E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:  0.270415604    
+ attenuation   8.69442970E-02
+ Current UP_NUM =           12
+ number          91
+ Enegy is  -10.8835335    
+ norm   0.152598113    
+ deltaNabla   1.18578970E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:  0.270415604    
+ attenuation   8.69131163E-02
+ Current UP_NUM =           12
+ number          93
+ Enegy is  -10.8917847    
+ norm   0.150053769    
+ deltaNabla   1.29528344E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:  0.270415604    
+ attenuation   8.68710130E-02
+ Current UP_NUM =           12
+ number          96
+ Enegy is  -10.9029379    
+ norm   0.145908892    
+ deltaNabla   1.42247975E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:  0.270415604    
+ attenuation   8.68174210E-02
+ Current UP_NUM =           12
+ number         100
+ Enegy is  -10.9171495    
+ norm   0.139772207    
+ deltaNabla   1.59439445E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:  0.270415604    
+ attenuation   8.67464319E-02
+ Current UP_NUM =           12
+ number         106
+ Enegy is  -10.9360027    
+ norm   0.129587263    
+ deltaNabla   1.76659226E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:  0.270415604    
+ attenuation   8.67150202E-02
+ Current UP_NUM =           12
+ number         109
+ Enegy is  -10.9443541    
+ norm   0.124210574    
+ deltaNabla   1.81084126E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:  0.270415604    
+ attenuation   8.66770446E-02
+ Current UP_NUM =           12
+ number         113
+ Enegy is  -10.9544582    
+ norm   0.116829023    
+ deltaNabla   1.85232610E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:  0.270415604    
+ attenuation   8.66463184E-02
+ Current UP_NUM =           12
+ number         117
+ Enegy is  -10.9626417    
+ norm   0.109429717    
+ deltaNabla   1.85253471E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:  0.270415604    
+ attenuation   8.66223350E-02
+ Current UP_NUM =           12
+ number         120
+ Enegy is  -10.9690313    
+ norm   0.103869215    
+ deltaNabla   1.84068829E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:  0.270415604    
+ attenuation   8.66159499E-02
+ Current UP_NUM =           12
+ number         121
+ Enegy is  -10.9707346    
+ norm   0.102052182    
+ deltaNabla   1.81703269E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:  0.270415604    
+ attenuation   8.65751803E-02
+ Current UP_NUM =           12
+ number         128
+ Enegy is  -10.9816074    
+ norm    8.96957293E-02
+ deltaNabla   1.70912594E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:  0.270415604    
+ attenuation   8.65696147E-02
+ Current UP_NUM =           12
+ number         129
+ Enegy is  -10.9830933    
+ norm    8.79966915E-02
+ deltaNabla   1.69903785E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:  0.270415604    
+ attenuation   8.65590498E-02
+ Current UP_NUM =           12
+ number         131
+ Enegy is  -10.9859133    
+ norm    8.46333355E-02
+ deltaNabla   1.68030709E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:  0.270415604    
+ attenuation   8.65547135E-02
+ Current UP_NUM =           12
+ number         132
+ Enegy is  -10.9870710    
+ norm    8.29956755E-02
+ deltaNabla   1.63765997E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:  0.270415604    
+ attenuation   8.65035728E-02
+ Current UP_NUM =           12
+ number         147
+ Enegy is  -11.0007315    
+ norm    6.11579530E-02
+ deltaNabla   1.25851482E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:  0.270415604    
+ attenuation   8.64877030E-02
+ Current UP_NUM =           12
+ number         155
+ Enegy is  -11.0049734    
+ norm    5.17112128E-02
+ deltaNabla   1.07712299E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:  0.270415604    
+ attenuation   8.64811540E-02
+ Current UP_NUM =           12
+ number         159
+ Enegy is  -11.0067253    
+ norm    4.75209542E-02
+ deltaNabla   1.01506710E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:  0.270415604    
+ attenuation   8.64731371E-02
+ Current UP_NUM =           12
+ number         166
+ Enegy is  -11.0088692    
+ norm    4.10334505E-02
+ deltaNabla   9.07454640E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:  0.270415604    
+ attenuation   8.64676535E-02
+ Current UP_NUM =           12
+ number         172
+ Enegy is  -11.0103350    
+ norm    3.61847505E-02
+ deltaNabla   7.64265656E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:  0.270415604    
+ attenuation   8.64646733E-02
+ Current UP_NUM =           12
+ number         177
+ Enegy is  -11.0111322    
+ norm    3.26529182E-02
+ deltaNabla   6.90754503E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:  0.270415604    
+ attenuation   8.64610597E-02
+ Current UP_NUM =           12
+ number         183
+ Enegy is  -11.0121002    
+ norm    2.88696159E-02
+ deltaNabla   5.76546416E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:  0.270415604    
+ attenuation   8.64609778E-02
+ Current UP_NUM =           12
+ number         184
+ Enegy is  -11.0121202    
+ norm    2.83151176E-02
+ deltaNabla   5.54498285E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:  0.270415604    
+ attenuation   8.64605010E-02
+ Current UP_NUM =           12
+ number         185
+ Enegy is  -11.0122490    
+ norm    2.77470257E-02
+ deltaNabla   5.68091869E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:  0.270415604    
+ attenuation   8.64584669E-02
+ Current UP_NUM =           12
+ number         192
+ Enegy is  -11.0127926    
+ norm    2.41919253E-02
+ deltaNabla   4.71511856E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:  0.270415604    
+ attenuation   8.64571333E-02
+ Current UP_NUM =           12
+ number         196
+ Enegy is  -11.0131493    
+ norm    2.23828144E-02
+ deltaNabla   4.11245972E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:  0.270415604    
+ attenuation   8.64569023E-02
+ Current UP_NUM =           12
+ number         199
+ Enegy is  -11.0132122    
+ norm    2.11927872E-02
+ deltaNabla   3.98775563E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:  0.270415604    
+ attenuation   8.64556134E-02
+ Current UP_NUM =           12
+ number         206
+ Enegy is  -11.0135574    
+ norm    1.86527930E-02
+ deltaNabla   3.84537503E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:  0.270415604    
+ attenuation   8.64556059E-02
+ Current UP_NUM =           12
+ number         207
+ Enegy is  -11.0135593    
+ norm    1.83411725E-02
+ deltaNabla   3.11620533E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:  0.270415604    
+ attenuation   8.64557326E-02
+ Current UP_NUM =           12
+ number         208
+ Enegy is  -11.0135241    
+ norm    1.80544350E-02
+ deltaNabla   2.86737457E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:  0.270415604    
+ attenuation   8.64533782E-02
+ Current UP_NUM =           12
+ number         214
+ Enegy is  -11.0141544    
+ norm    1.61201954E-02
+ deltaNabla   2.57996842E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:  0.270415604    
+ attenuation   8.64526480E-02
+ Current UP_NUM =           12
+ number         219
+ Enegy is  -11.0143509    
+ norm    1.48207368E-02
+ deltaNabla   2.98959203E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:  0.270415604    
+ attenuation   8.64521414E-02
+ Current UP_NUM =           12
+ number         225
+ Enegy is  -11.0144863    
+ norm    1.34964725E-02
+ deltaNabla   1.76886097E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:  0.270415604    
+ attenuation   8.64520743E-02
+ Current UP_NUM =           12
+ number         228
+ Enegy is  -11.0145035    
+ norm    1.29329888E-02
+ deltaNabla   1.82691962E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:  0.270415604    
+ attenuation   8.64514709E-02
+ Current UP_NUM =           12
+ number         245
+ Enegy is  -11.0146646    
+ norm    1.04769068E-02
+ deltaNabla   1.08976848E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:  0.270415604    
+ attenuation   8.64511952E-02
+ Current UP_NUM =           12
+ number         254
+ Enegy is  -11.0147381    
+ norm    9.59516224E-03
+ deltaNabla   6.34128228E-05
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:  0.270415604    
+ attenuation   8.64509717E-02
+ Current UP_NUM =           12
+ number         255
+ Enegy is  -11.0147982    
+ norm    9.47110076E-03
+ deltaNabla   1.24061480E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:  0.270415604    
+ attenuation   8.64511579E-02
+ Current UP_NUM =           12
+ number         257
+ Enegy is  -11.0147486    
+ norm    9.36071947E-03
+ deltaNabla  -5.33675775E-05
+ alpha:   1.0000000000000000     
+ 
+ debugParsent:  0.270415604    
+ attenuation   4.32254411E-02
+ Current UP_NUM =           12
+ number         260
+ Enegy is  -11.0148230    
+ norm    9.16337315E-03
+ deltaNabla   2.70744786E-05
+ alpha:   1.0000000000000000     
+ 
+ debugParsent:  0.270415604    
+ attenuation   4.32253480E-02
+ Current UP_NUM =           12
+ number         261
+ Enegy is  -11.0148716    
+ norm    9.09181219E-03
+ deltaNabla   7.15609640E-05
+ alpha:   1.0000000000000000     
+ 
+ debugParsent:  0.270415604    
+ attenuation   4.32252176E-02
+ Current UP_NUM =           12
+ number         267
+ Enegy is  -11.0149422    
+ norm    8.84725060E-03
+ deltaNabla  -6.47548586E-06
+ alpha:  0.50000000000000000     
+ 
+ debugParsent:  0.270415604    
+ attenuation   2.16126349E-02
+ Current UP_NUM =           12
+ number         268
+ Enegy is  -11.0149136    
+ norm    8.84064380E-03
+ deltaNabla   6.60680234E-06
+ alpha:  0.50000000000000000     
+ 
+ debugParsent:  0.270415604    
+ attenuation   2.16126833E-02
+ Current UP_NUM =           12
+ number         269
+ Enegy is  -11.0148630    
+ norm    8.86696763E-03
+ deltaNabla  -2.63238326E-05
+ alpha:  0.25000000000000000     
+ 
+ debugParsent:  0.270415604    
+ attenuation   1.08063305E-02
+ Current UP_NUM =           12
+ number         272
+ Enegy is  -11.0148859    
+ norm    8.81974306E-03
+ deltaNabla  -9.94093716E-06
+ alpha:  0.12500000000000000     
+ 
+ debugParsent:  0.270415604    
+ attenuation   5.40316897E-03
+ Current UP_NUM =           12
+ number         273
+ Enegy is  -11.0148706    
+ norm    8.82511120E-03
+ deltaNabla  -5.36814332E-06
+ alpha:   6.2500000000000000E-002
+ 
+ debugParsent:  0.270415604    
+ attenuation   2.70158867E-03
+ Current UP_NUM =           12
+ number         274
+ Enegy is  -11.0148344    
+ norm    8.85124784E-03
+ deltaNabla  -2.61366367E-05
+ alpha:   3.1250000000000000E-002
+ 
+ debugParsent:  0.270415604    
+ attenuation   1.35079364E-03
+ Current UP_NUM =           12
+ number         277
+ Enegy is  -11.0148458    
+ norm    8.83833319E-03
+ deltaNabla  -5.38025051E-06
+ alpha:   1.5625000000000000E-002
+ 
+ debugParsent:  0.270415604    
+ attenuation   6.75396819E-04
+ Current UP_NUM =           12
+ number         278
+ Enegy is  -11.0148468    
+ norm    8.83666892E-03
+ deltaNabla   1.66427344E-06
+ alpha:   1.5625000000000000E-002
+ 
+ debugParsent:  0.270415604    
+ attenuation   3.37698380E-04
+ Current UP_NUM =           12
+ number         280
+ Enegy is  -11.0148478    
+ norm    8.83501023E-03
+ deltaNabla   3.54740769E-06
+ alpha:   7.8125000000000000E-003
+ 
+ debugParsent:  0.270415604    
+ attenuation   1.68849219E-04
+ Current UP_NUM =           12
+ number         282
+ Enegy is  -11.0148439    
+ norm    8.83769710E-03
+ deltaNabla  -1.32154673E-06
+ alpha:   1.9531250000000000E-003
+ 
+ debugParsent:  0.270415604    
+ attenuation   8.44245951E-05
+ Current UP_NUM =           12
+ number         283
+ Enegy is  -11.0148487    
+ norm    8.83369707E-03
+ deltaNabla   4.00003046E-06
+ alpha:   1.9531250000000000E-003
+ 
+ debugParsent:  0.270415604    
+ attenuation   4.22123012E-05
+ Current UP_NUM =           12
+ number         285
+ Enegy is  -11.0148468    
+ norm    8.83512944E-03
+ deltaNabla  -7.04079866E-07
+ alpha:   4.8828125000000000E-004
+ 
+ debugParsent:  0.270415604    
+ attenuation   2.11061470E-05
+ Current UP_NUM =           12
+ number         286
+ Enegy is  -11.0148506    
+ norm    8.83198529E-03
+ deltaNabla   3.14414501E-06
+ alpha:   4.8828125000000000E-004
+ 
+ debugParsent:  0.270415604    
+ attenuation   2.11061488E-05
+ Current UP_NUM =           12
+ number         287
+ Enegy is  -11.0148478    
+ norm    8.83433502E-03
+ deltaNabla  -2.34972686E-06
+ alpha:   2.4414062500000000E-004
+ 
+ debugParsent:  0.270415604    
+ attenuation   5.15286880E-09
+ Current UP_NUM =           12
+ number         299
+ Enegy is  -11.0148468    
+ norm    8.83509777E-03
+ deltaNabla   0.00000000    
+ alpha:   5.9604644775390625E-008
+         299
+ enegys:   16.7651253       3.14381310E-41   0.00000000       0.00000000       0.00000000       0.00000000       1.40129846E-44   0.00000000       1.40129846E-44   0.00000000       3.42257521E-35  -11.0148468       0.00000000       0.00000000       0.00000000       1.40129846E-44   0.00000000       0.00000000       0.00000000       0.00000000       0.00000000       0.00000000       0.00000000       0.00000000    
+ start SQ
+            (0.204219162,0.00000000)       (-9.907273203E-02,0.00000000)       (-9.907421470E-02,0.00000000)       (-9.906361997E-02,0.00000000)            (0.202947363,0.00000000)       (-9.808829427E-02,0.00000000)       (-9.907341748E-02,0.00000000)       (-9.807910025E-02,0.00000000)            (0.202936575,0.00000000)
+       (0.302804142,1.146741211E-03)
+          27  start
+     6         2        -6        10     
+ UP_NUM =           13
+ HamilSize     20058300
+ created state
+ created reststate
+ start raily
+ 
+ debugParsent:   2.00583005    
+ attenuation  0.141166165    
+ Current UP_NUM =           13
+ number           1
+ Enegy is -0.533036530    
+ norm    3.21540332    
+ deltaNabla  -3.20656824    
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation  0.120488487    
+ Current UP_NUM =           13
+ number           2
+ Enegy is  -2.96443176    
+ norm    2.73881602    
+ deltaNabla  0.476587296    
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation  0.109980345    
+ Current UP_NUM =           13
+ number           3
+ Enegy is  -4.55040312    
+ norm    2.46961093    
+ deltaNabla  0.269205093    
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation  0.103030525    
+ Current UP_NUM =           13
+ number           4
+ Enegy is  -5.77705860    
+ norm    2.25810361    
+ deltaNabla  0.211507320    
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   9.79561433E-02
+ Current UP_NUM =           13
+ number           5
+ Enegy is  -6.78263521    
+ norm    2.08059096    
+ deltaNabla  0.177512646    
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   9.42121148E-02
+ Current UP_NUM =           13
+ number           6
+ Enegy is  -7.59402704    
+ norm    1.91318810    
+ deltaNabla  0.167402864    
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   9.14318711E-02
+ Current UP_NUM =           13
+ number           7
+ Enegy is  -8.23954678    
+ norm    1.75270426    
+ deltaNabla  0.160483837    
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   8.92780498E-02
+ Current UP_NUM =           13
+ number           8
+ Enegy is  -8.76725769    
+ norm    1.60695553    
+ deltaNabla  0.145748734    
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   8.75932649E-02
+ Current UP_NUM =           13
+ number           9
+ Enegy is  -9.19814110    
+ norm    1.47512996    
+ deltaNabla  0.131825566    
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   8.62328783E-02
+ Current UP_NUM =           13
+ number          10
+ Enegy is  -9.55834579    
+ norm    1.35302234    
+ deltaNabla  0.122107625    
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   8.51360932E-02
+ Current UP_NUM =           13
+ number          11
+ Enegy is  -9.85713387    
+ norm    1.23972452    
+ deltaNabla  0.113297820    
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   8.42362344E-02
+ Current UP_NUM =           13
+ number          12
+ Enegy is  -10.1080866    
+ norm    1.13838315    
+ deltaNabla  0.101341367    
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   8.35058689E-02
+ Current UP_NUM =           13
+ number          13
+ Enegy is  -10.3157482    
+ norm    1.04854119    
+ deltaNabla   8.98419619E-02
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   8.29046220E-02
+ Current UP_NUM =           13
+ number          14
+ Enegy is  -10.4894419    
+ norm   0.967987895    
+ deltaNabla   8.05532932E-02
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   8.24036226E-02
+ Current UP_NUM =           13
+ number          15
+ Enegy is  -10.6361141    
+ norm   0.894870698    
+ deltaNabla   7.31171966E-02
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   8.19733366E-02
+ Current UP_NUM =           13
+ number          16
+ Enegy is  -10.7635117    
+ norm   0.830118001    
+ deltaNabla   6.47526979E-02
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   8.16041529E-02
+ Current UP_NUM =           13
+ number          17
+ Enegy is  -10.8738928    
+ norm   0.773505211    
+ deltaNabla   5.66127896E-02
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   8.12912434E-02
+ Current UP_NUM =           13
+ number          18
+ Enegy is  -10.9682302    
+ norm   0.723510385    
+ deltaNabla   4.99948263E-02
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   8.10194239E-02
+ Current UP_NUM =           13
+ number          19
+ Enegy is  -11.0507746    
+ norm   0.678855598    
+ deltaNabla   4.46547866E-02
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   8.07828382E-02
+ Current UP_NUM =           13
+ number          20
+ Enegy is  -11.1230688    
+ norm   0.638744056    
+ deltaNabla   4.01115417E-02
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   8.05751160E-02
+ Current UP_NUM =           13
+ number          21
+ Enegy is  -11.1868954    
+ norm   0.603258848    
+ deltaNabla   3.54852080E-02
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   8.03909078E-02
+ Current UP_NUM =           13
+ number          22
+ Enegy is  -11.2437696    
+ norm   0.571791887    
+ deltaNabla   3.14669609E-02
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   8.02253336E-02
+ Current UP_NUM =           13
+ number          23
+ Enegy is  -11.2951164    
+ norm   0.543896616    
+ deltaNabla   2.78952718E-02
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   8.00743476E-02
+ Current UP_NUM =           13
+ number          24
+ Enegy is  -11.3421230    
+ norm   0.518973589    
+ deltaNabla   2.49230266E-02
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.99381137E-02
+ Current UP_NUM =           13
+ number          25
+ Enegy is  -11.3846893    
+ norm   0.496564656    
+ deltaNabla   2.24089324E-02
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.98158720E-02
+ Current UP_NUM =           13
+ number          26
+ Enegy is  -11.4230080    
+ norm   0.475880504    
+ deltaNabla   2.06841528E-02
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.97024295E-02
+ Current UP_NUM =           13
+ number          27
+ Enegy is  -11.4586725    
+ norm   0.457078338    
+ deltaNabla   1.88021660E-02
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.95977265E-02
+ Current UP_NUM =           13
+ number          28
+ Enegy is  -11.4916811    
+ norm   0.439930707    
+ deltaNabla   1.71476305E-02
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.95026422E-02
+ Current UP_NUM =           13
+ number          29
+ Enegy is  -11.5217323    
+ norm   0.424298316    
+ deltaNabla   1.56323910E-02
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.94120431E-02
+ Current UP_NUM =           13
+ number          30
+ Enegy is  -11.5504313    
+ norm   0.409880966    
+ deltaNabla   1.44173503E-02
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.93303251E-02
+ Current UP_NUM =           13
+ number          31
+ Enegy is  -11.5763760    
+ norm   0.396726012    
+ deltaNabla   1.31549537E-02
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.92528763E-02
+ Current UP_NUM =           13
+ number          32
+ Enegy is  -11.6010122    
+ norm   0.384414494    
+ deltaNabla   1.23115182E-02
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.91800916E-02
+ Current UP_NUM =           13
+ number          33
+ Enegy is  -11.6242104    
+ norm   0.372995645    
+ deltaNabla   1.14188492E-02
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.91101232E-02
+ Current UP_NUM =           13
+ number          34
+ Enegy is  -11.6465511    
+ norm   0.362264752    
+ deltaNabla   1.07308924E-02
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.90462419E-02
+ Current UP_NUM =           13
+ number          35
+ Enegy is  -11.6669817    
+ norm   0.352362424    
+ deltaNabla   9.90232825E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.89854527E-02
+ Current UP_NUM =           13
+ number          36
+ Enegy is  -11.6864529    
+ norm   0.342781931    
+ deltaNabla   9.58049297E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.89274424E-02
+ Current UP_NUM =           13
+ number          37
+ Enegy is  -11.7050648    
+ norm   0.333736211    
+ deltaNabla   9.04572010E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.88732469E-02
+ Current UP_NUM =           13
+ number          38
+ Enegy is  -11.7224770    
+ norm   0.325186521    
+ deltaNabla   8.54969025E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.88237005E-02
+ Current UP_NUM =           13
+ number          39
+ Enegy is  -11.7384148    
+ norm   0.317122638    
+ deltaNabla   8.06388259E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.87742063E-02
+ Current UP_NUM =           13
+ number          40
+ Enegy is  -11.7543564    
+ norm   0.309493154    
+ deltaNabla   7.62948394E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.87282214E-02
+ Current UP_NUM =           13
+ number          41
+ Enegy is  -11.7691860    
+ norm   0.302252263    
+ deltaNabla   7.24089146E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.86840022E-02
+ Current UP_NUM =           13
+ number          42
+ Enegy is  -11.7834635    
+ norm   0.295341760    
+ deltaNabla   6.91050291E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.86437541E-02
+ Current UP_NUM =           13
+ number          43
+ Enegy is  -11.7964725    
+ norm   0.288867027    
+ deltaNabla   6.47473335E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.86036551E-02
+ Current UP_NUM =           13
+ number          44
+ Enegy is  -11.8094444    
+ norm   0.282709599    
+ deltaNabla   6.15742803E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.85667598E-02
+ Current UP_NUM =           13
+ number          45
+ Enegy is  -11.8213940    
+ norm   0.276849270    
+ deltaNabla   5.86032867E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.85297453E-02
+ Current UP_NUM =           13
+ number          46
+ Enegy is  -11.8333912    
+ norm   0.271246314    
+ deltaNabla   5.60295582E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.84957781E-02
+ Current UP_NUM =           13
+ number          47
+ Enegy is  -11.8444138    
+ norm   0.265968621    
+ deltaNabla   5.27769327E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.84597918E-02
+ Current UP_NUM =           13
+ number          48
+ Enegy is  -11.8560991    
+ norm   0.260899365    
+ deltaNabla   5.06925583E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.84269869E-02
+ Current UP_NUM =           13
+ number          49
+ Enegy is  -11.8667603    
+ norm   0.256067336    
+ deltaNabla   4.83202934E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.83964619E-02
+ Current UP_NUM =           13
+ number          50
+ Enegy is  -11.8766909    
+ norm   0.251572520    
+ deltaNabla   4.49481606E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.83654302E-02
+ Current UP_NUM =           13
+ number          51
+ Enegy is  -11.8867941    
+ norm   0.247228980    
+ deltaNabla   4.34353948E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.83359557E-02
+ Current UP_NUM =           13
+ number          52
+ Enegy is  -11.8963957    
+ norm   0.243067443    
+ deltaNabla   4.16153669E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.83084035E-02
+ Current UP_NUM =           13
+ number          53
+ Enegy is  -11.9053774    
+ norm   0.239155620    
+ deltaNabla   3.91182303E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.82804191E-02
+ Current UP_NUM =           13
+ number          54
+ Enegy is  -11.9145079    
+ norm   0.235413328    
+ deltaNabla   3.74229252E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.82531723E-02
+ Current UP_NUM =           13
+ number          55
+ Enegy is  -11.9234047    
+ norm   0.231855690    
+ deltaNabla   3.55763733E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.82290921E-02
+ Current UP_NUM =           13
+ number          56
+ Enegy is  -11.9312725    
+ norm   0.228535861    
+ deltaNabla   3.31982970E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.82046765E-02
+ Current UP_NUM =           13
+ number          57
+ Enegy is  -11.9392529    
+ norm   0.225383490    
+ deltaNabla   3.15237045E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.81831741E-02
+ Current UP_NUM =           13
+ number          58
+ Enegy is  -11.9462862    
+ norm   0.222483397    
+ deltaNabla   2.90009379E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.81576633E-02
+ Current UP_NUM =           13
+ number          59
+ Enegy is  -11.9546375    
+ norm   0.219630018    
+ deltaNabla   2.85337865E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.81360120E-02
+ Current UP_NUM =           13
+ number          60
+ Enegy is  -11.9617271    
+ norm   0.217020378    
+ deltaNabla   2.60964036E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.81125575E-02
+ Current UP_NUM =           13
+ number          61
+ Enegy is  -11.9694128    
+ norm   0.214493737    
+ deltaNabla   2.52664089E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.80907199E-02
+ Current UP_NUM =           13
+ number          62
+ Enegy is  -11.9765730    
+ norm   0.212137163    
+ deltaNabla   2.35657394E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.80697241E-02
+ Current UP_NUM =           13
+ number          63
+ Enegy is  -11.9834604    
+ norm   0.209931508    
+ deltaNabla   2.20565498E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.80469030E-02
+ Current UP_NUM =           13
+ number          64
+ Enegy is  -11.9909525    
+ norm   0.207807079    
+ deltaNabla   2.12442875E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.80284330E-02
+ Current UP_NUM =           13
+ number          65
+ Enegy is  -11.9970179    
+ norm   0.205898643    
+ deltaNabla   1.90843642E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.80089349E-02
+ Current UP_NUM =           13
+ number          66
+ Enegy is  -12.0034246    
+ norm   0.204085305    
+ deltaNabla   1.81333721E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.79900923E-02
+ Current UP_NUM =           13
+ number          67
+ Enegy is  -12.0096188    
+ norm   0.202395290    
+ deltaNabla   1.69001520E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.79716596E-02
+ Current UP_NUM =           13
+ number          68
+ Enegy is  -12.0156803    
+ norm   0.200804710    
+ deltaNabla   1.59057975E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.79511556E-02
+ Current UP_NUM =           13
+ number          69
+ Enegy is  -12.0224276    
+ norm   0.199223399    
+ deltaNabla   1.58131123E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.79318362E-02
+ Current UP_NUM =           13
+ number          70
+ Enegy is  -12.0287876    
+ norm   0.197758734    
+ deltaNabla   1.46466494E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.79140443E-02
+ Current UP_NUM =           13
+ number          71
+ Enegy is  -12.0346479    
+ norm   0.196412548    
+ deltaNabla   1.34618580E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.78967217E-02
+ Current UP_NUM =           13
+ number          72
+ Enegy is  -12.0403566    
+ norm   0.195147619    
+ deltaNabla   1.26492977E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.78788403E-02
+ Current UP_NUM =           13
+ number          73
+ Enegy is  -12.0462513    
+ norm   0.193918139    
+ deltaNabla   1.22947991E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.78606758E-02
+ Current UP_NUM =           13
+ number          74
+ Enegy is  -12.0522423    
+ norm   0.192731127    
+ deltaNabla   1.18701160E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.78433457E-02
+ Current UP_NUM =           13
+ number          75
+ Enegy is  -12.0579624    
+ norm   0.191621736    
+ deltaNabla   1.10939145E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.78252780E-02
+ Current UP_NUM =           13
+ number          76
+ Enegy is  -12.0639277    
+ norm   0.190537959    
+ deltaNabla   1.08377635E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.78060481E-02
+ Current UP_NUM =           13
+ number          77
+ Enegy is  -12.0702791    
+ norm   0.189449251    
+ deltaNabla   1.08870864E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.77919665E-02
+ Current UP_NUM =           13
+ number          78
+ Enegy is  -12.0749302    
+ norm   0.188530996    
+ deltaNabla   9.18254256E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.77745619E-02
+ Current UP_NUM =           13
+ number          79
+ Enegy is  -12.0806847    
+ norm   0.187543154    
+ deltaNabla   9.87842679E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.77587146E-02
+ Current UP_NUM =           13
+ number          80
+ Enegy is  -12.0859261    
+ norm   0.186620325    
+ deltaNabla   9.22828913E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.77427554E-02
+ Current UP_NUM =           13
+ number          81
+ Enegy is  -12.0912046    
+ norm   0.185707480    
+ deltaNabla   9.12845135E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.77260661E-02
+ Current UP_NUM =           13
+ number          82
+ Enegy is  -12.0967283    
+ norm   0.184778959    
+ deltaNabla   9.28521156E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.77111053E-02
+ Current UP_NUM =           13
+ number          83
+ Enegy is  -12.1016827    
+ norm   0.183903337    
+ deltaNabla   8.75622034E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.76956528E-02
+ Current UP_NUM =           13
+ number          84
+ Enegy is  -12.1068020    
+ norm   0.183007464    
+ deltaNabla   8.95872712E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.76814371E-02
+ Current UP_NUM =           13
+ number          85
+ Enegy is  -12.1115131    
+ norm   0.182148457    
+ deltaNabla   8.59007239E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.76655897E-02
+ Current UP_NUM =           13
+ number          86
+ Enegy is  -12.1167660    
+ norm   0.181223869    
+ deltaNabla   9.24587250E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.76495785E-02
+ Current UP_NUM =           13
+ number          87
+ Enegy is  -12.1220751    
+ norm   0.180282578    
+ deltaNabla   9.41291451E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.76359290E-02
+ Current UP_NUM =           13
+ number          88
+ Enegy is  -12.1266031    
+ norm   0.179404870    
+ deltaNabla   8.77708197E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.76202828E-02
+ Current UP_NUM =           13
+ number          89
+ Enegy is  -12.1317959    
+ norm   0.178455114    
+ deltaNabla   9.49755311E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.76046142E-02
+ Current UP_NUM =           13
+ number          90
+ Enegy is  -12.1369991    
+ norm   0.177477822    
+ deltaNabla   9.77292657E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.75904581E-02
+ Current UP_NUM =           13
+ number          91
+ Enegy is  -12.1417017    
+ norm   0.176520050    
+ deltaNabla   9.57772136E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.75750428E-02
+ Current UP_NUM =           13
+ number          92
+ Enegy is  -12.1468229    
+ norm   0.175463542    
+ deltaNabla   1.05650723E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.75626227E-02
+ Current UP_NUM =           13
+ number          93
+ Enegy is  -12.1509523    
+ norm   0.174478590    
+ deltaNabla   9.84951854E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.75483176E-02
+ Current UP_NUM =           13
+ number          94
+ Enegy is  -12.1557074    
+ norm   0.173401088    
+ deltaNabla   1.07750297E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.75339231E-02
+ Current UP_NUM =           13
+ number          95
+ Enegy is  -12.1604967    
+ norm   0.172284484    
+ deltaNabla   1.11660361E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.75200948E-02
+ Current UP_NUM =           13
+ number          96
+ Enegy is  -12.1650972    
+ norm   0.171152025    
+ deltaNabla   1.13245845E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.75066093E-02
+ Current UP_NUM =           13
+ number          97
+ Enegy is  -12.1695862    
+ norm   0.169990331    
+ deltaNabla   1.16169453E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.74920657E-02
+ Current UP_NUM =           13
+ number          98
+ Enegy is  -12.1744299    
+ norm   0.168756753    
+ deltaNabla   1.23357773E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.74807632E-02
+ Current UP_NUM =           13
+ number          99
+ Enegy is  -12.1781931    
+ norm   0.167589769    
+ deltaNabla   1.16698444E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.74675161E-02
+ Current UP_NUM =           13
+ number         100
+ Enegy is  -12.1826096    
+ norm   0.166322440    
+ deltaNabla   1.26732886E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.74549842E-02
+ Current UP_NUM =           13
+ number         101
+ Enegy is  -12.1867867    
+ norm   0.165048286    
+ deltaNabla   1.27415359E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.74439722E-02
+ Current UP_NUM =           13
+ number         102
+ Enegy is  -12.1904583    
+ norm   0.163779035    
+ deltaNabla   1.26925111E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.74315000E-02
+ Current UP_NUM =           13
+ number         103
+ Enegy is  -12.1946173    
+ norm   0.162415609    
+ deltaNabla   1.36342645E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.74194673E-02
+ Current UP_NUM =           13
+ number         104
+ Enegy is  -12.1986313    
+ norm   0.161033183    
+ deltaNabla   1.38242543E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.74089620E-02
+ Current UP_NUM =           13
+ number         105
+ Enegy is  -12.2021370    
+ norm   0.159660190    
+ deltaNabla   1.37299299E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.73961321E-02
+ Current UP_NUM =           13
+ number         106
+ Enegy is  -12.2064209    
+ norm   0.158158928    
+ deltaNabla   1.50126219E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.73853287E-02
+ Current UP_NUM =           13
+ number         107
+ Enegy is  -12.2100267    
+ norm   0.156699479    
+ deltaNabla   1.45944953E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.73747116E-02
+ Current UP_NUM =           13
+ number         108
+ Enegy is  -12.2135744    
+ norm   0.155230179    
+ deltaNabla   1.46929920E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.73631483E-02
+ Current UP_NUM =           13
+ number         109
+ Enegy is  -12.2174368    
+ norm   0.153673753    
+ deltaNabla   1.55642629E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.73530826E-02
+ Current UP_NUM =           13
+ number         110
+ Enegy is  -12.2208023    
+ norm   0.152144805    
+ deltaNabla   1.52894855E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.73410499E-02
+ Current UP_NUM =           13
+ number         111
+ Enegy is  -12.2248240    
+ norm   0.150502473    
+ deltaNabla   1.64233148E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.73310736E-02
+ Current UP_NUM =           13
+ number         112
+ Enegy is  -12.2281590    
+ norm   0.148908362    
+ deltaNabla   1.59411132E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.73215219E-02
+ Current UP_NUM =           13
+ number         113
+ Enegy is  -12.2313557    
+ norm   0.147305608    
+ deltaNabla   1.60275400E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.73108825E-02
+ Current UP_NUM =           13
+ number         114
+ Enegy is  -12.2349157    
+ norm   0.145624936    
+ deltaNabla   1.68067217E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.73008317E-02
+ Current UP_NUM =           13
+ number         115
+ Enegy is  -12.2382774    
+ norm   0.143944919    
+ deltaNabla   1.68001652E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.72925466E-02
+ Current UP_NUM =           13
+ number         116
+ Enegy is  -12.2410526    
+ norm   0.142313018    
+ deltaNabla   1.63190067E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.72830397E-02
+ Current UP_NUM =           13
+ number         117
+ Enegy is  -12.2442341    
+ norm   0.140629798    
+ deltaNabla   1.68322027E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.72734508E-02
+ Current UP_NUM =           13
+ number         118
+ Enegy is  -12.2474461    
+ norm   0.138907909    
+ deltaNabla   1.72188878E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.72642493E-02
+ Current UP_NUM =           13
+ number         119
+ Enegy is  -12.2505274    
+ norm   0.137173340    
+ deltaNabla   1.73456967E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.72551447E-02
+ Current UP_NUM =           13
+ number         120
+ Enegy is  -12.2535801    
+ norm   0.135420308    
+ deltaNabla   1.75303221E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.72466883E-02
+ Current UP_NUM =           13
+ number         121
+ Enegy is  -12.2564135    
+ norm   0.133674845    
+ deltaNabla   1.74546242E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.72379339E-02
+ Current UP_NUM =           13
+ number         122
+ Enegy is  -12.2593489    
+ norm   0.131911799    
+ deltaNabla   1.76304579E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.72295743E-02
+ Current UP_NUM =           13
+ number         123
+ Enegy is  -12.2621517    
+ norm   0.130161688    
+ deltaNabla   1.75011158E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.72228986E-02
+ Current UP_NUM =           13
+ number         124
+ Enegy is  -12.2643881    
+ norm   0.128460392    
+ deltaNabla   1.70129538E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.72156492E-02
+ Current UP_NUM =           13
+ number         125
+ Enegy is  -12.2668209    
+ norm   0.126715317    
+ deltaNabla   1.74507499E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.72096738E-02
+ Current UP_NUM =           13
+ number         126
+ Enegy is  -12.2688265    
+ norm   0.125053346    
+ deltaNabla   1.66197121E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.72023201E-02
+ Current UP_NUM =           13
+ number         127
+ Enegy is  -12.2712936    
+ norm   0.123267926    
+ deltaNabla   1.78541988E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.71969184E-02
+ Current UP_NUM =           13
+ number         128
+ Enegy is  -12.2731066    
+ norm   0.121570505    
+ deltaNabla   1.69742107E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.71891624E-02
+ Current UP_NUM =           13
+ number         129
+ Enegy is  -12.2757082    
+ norm   0.119753130    
+ deltaNabla   1.81737542E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.71833882E-02
+ Current UP_NUM =           13
+ number         130
+ Enegy is  -12.2776461    
+ norm   0.118024953    
+ deltaNabla   1.72817707E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.71770850E-02
+ Current UP_NUM =           13
+ number         131
+ Enegy is  -12.2797642    
+ norm   0.116271019    
+ deltaNabla   1.75393373E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.71711394E-02
+ Current UP_NUM =           13
+ number         132
+ Enegy is  -12.2817593    
+ norm   0.114528187    
+ deltaNabla   1.74283236E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.71658346E-02
+ Current UP_NUM =           13
+ number         133
+ Enegy is  -12.2835417    
+ norm   0.112822242    
+ deltaNabla   1.70594454E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.71598592E-02
+ Current UP_NUM =           13
+ number         134
+ Enegy is  -12.2855492    
+ norm   0.111075222    
+ deltaNabla   1.74701959E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.71538392E-02
+ Current UP_NUM =           13
+ number         135
+ Enegy is  -12.2875710    
+ norm   0.109328523    
+ deltaNabla   1.74669921E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.71492571E-02
+ Current UP_NUM =           13
+ number         136
+ Enegy is  -12.2891102    
+ norm   0.107672147    
+ deltaNabla   1.65637583E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.71434680E-02
+ Current UP_NUM =           13
+ number         137
+ Enegy is  -12.2910566    
+ norm   0.105952658    
+ deltaNabla   1.71948969E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.71382377E-02
+ Current UP_NUM =           13
+ number         138
+ Enegy is  -12.2928143    
+ norm   0.104262009    
+ deltaNabla   1.69064850E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.71334246E-02
+ Current UP_NUM =           13
+ number         139
+ Enegy is  -12.2944326    
+ norm   0.102603726    
+ deltaNabla   1.65828317E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.71297440E-02
+ Current UP_NUM =           13
+ number         140
+ Enegy is  -12.2956696    
+ norm   0.101026177    
+ deltaNabla   1.57754868E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.71238729E-02
+ Current UP_NUM =           13
+ number         141
+ Enegy is  -12.2976427    
+ norm    9.93360728E-02
+ deltaNabla   1.69010460E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.71187544E-02
+ Current UP_NUM =           13
+ number         142
+ Enegy is  -12.2993631    
+ norm    9.76914465E-02
+ deltaNabla   1.64462626E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.71143883E-02
+ Current UP_NUM =           13
+ number         143
+ Enegy is  -12.3008318    
+ norm    9.60980132E-02
+ deltaNabla   1.59343332E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.71100521E-02
+ Current UP_NUM =           13
+ number         144
+ Enegy is  -12.3022919    
+ norm    9.45112184E-02
+ deltaNabla   1.58679485E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.71070644E-02
+ Current UP_NUM =           13
+ number         145
+ Enegy is  -12.3032951    
+ norm    9.30232182E-02
+ deltaNabla   1.48800015E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.71025643E-02
+ Current UP_NUM =           13
+ number         146
+ Enegy is  -12.3048105    
+ norm    9.14681479E-02
+ deltaNabla   1.55507028E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70980343E-02
+ Current UP_NUM =           13
+ number         147
+ Enegy is  -12.3063345    
+ norm    8.99000838E-02
+ deltaNabla   1.56806409E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70939514E-02
+ Current UP_NUM =           13
+ number         148
+ Enegy is  -12.3077078    
+ norm    8.83954391E-02
+ deltaNabla   1.50464475E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70899281E-02
+ Current UP_NUM =           13
+ number         149
+ Enegy is  -12.3090611    
+ norm    8.68645459E-02
+ deltaNabla   1.53089315E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70854726E-02
+ Current UP_NUM =           13
+ number         150
+ Enegy is  -12.3105621    
+ norm    8.53194892E-02
+ deltaNabla   1.54505670E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70813450E-02
+ Current UP_NUM =           13
+ number         151
+ Enegy is  -12.3119516    
+ norm    8.38050544E-02
+ deltaNabla   1.51443481E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70789087E-02
+ Current UP_NUM =           13
+ number         152
+ Enegy is  -12.3127708    
+ norm    8.24148282E-02
+ deltaNabla   1.39022619E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70771354E-02
+ Current UP_NUM =           13
+ number         153
+ Enegy is  -12.3133678    
+ norm    8.10859576E-02
+ deltaNabla   1.32887065E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70746395E-02
+ Current UP_NUM =           13
+ number         154
+ Enegy is  -12.3142090    
+ norm    7.97218904E-02
+ deltaNabla   1.36406720E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70706162E-02
+ Current UP_NUM =           13
+ number         155
+ Enegy is  -12.3155622    
+ norm    7.82582536E-02
+ deltaNabla   1.46363676E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70679414E-02
+ Current UP_NUM =           13
+ number         156
+ Enegy is  -12.3164635    
+ norm    7.69126639E-02
+ deltaNabla   1.34558976E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70658851E-02
+ Current UP_NUM =           13
+ number         157
+ Enegy is  -12.3171549    
+ norm    7.56264031E-02
+ deltaNabla   1.28626078E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70633966E-02
+ Current UP_NUM =           13
+ number         158
+ Enegy is  -12.3179932    
+ norm    7.43209496E-02
+ deltaNabla   1.30545348E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70608261E-02
+ Current UP_NUM =           13
+ number         159
+ Enegy is  -12.3188601    
+ norm    7.30292350E-02
+ deltaNabla   1.29171461E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70596415E-02
+ Current UP_NUM =           13
+ number         160
+ Enegy is  -12.3192577    
+ norm    7.18594417E-02
+ deltaNabla   1.16979331E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70564601E-02
+ Current UP_NUM =           13
+ number         161
+ Enegy is  -12.3203306    
+ norm    7.05536008E-02
+ deltaNabla   1.30584091E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70546421E-02
+ Current UP_NUM =           13
+ number         162
+ Enegy is  -12.3209419    
+ norm    6.93787262E-02
+ deltaNabla   1.17487460E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70521834E-02
+ Current UP_NUM =           13
+ number         163
+ Enegy is  -12.3217707    
+ norm    6.81583211E-02
+ deltaNabla   1.22040510E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70508796E-02
+ Current UP_NUM =           13
+ number         164
+ Enegy is  -12.3222103    
+ norm    6.70438856E-02
+ deltaNabla   1.11443549E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70488083E-02
+ Current UP_NUM =           13
+ number         165
+ Enegy is  -12.3229084    
+ norm    6.58848137E-02
+ deltaNabla   1.15907192E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70478323E-02
+ Current UP_NUM =           13
+ number         166
+ Enegy is  -12.3232374    
+ norm    6.48445711E-02
+ deltaNabla   1.04024261E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70462155E-02
+ Current UP_NUM =           13
+ number         167
+ Enegy is  -12.3237801    
+ norm    6.37576431E-02
+ deltaNabla   1.08692795E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70444348E-02
+ Current UP_NUM =           13
+ number         168
+ Enegy is  -12.3243799    
+ norm    6.26827031E-02
+ deltaNabla   1.07493997E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70439059E-02
+ Current UP_NUM =           13
+ number         169
+ Enegy is  -12.3245592    
+ norm    6.17139935E-02
+ deltaNabla   9.68709588E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70413578E-02
+ Current UP_NUM =           13
+ number         170
+ Enegy is  -12.3254175    
+ norm    6.05693683E-02
+ deltaNabla   1.14462525E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70398378E-02
+ Current UP_NUM =           13
+ number         171
+ Enegy is  -12.3259296    
+ norm    5.95343821E-02
+ deltaNabla   1.03498623E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70400316E-02
+ Current UP_NUM =           13
+ number         172
+ Enegy is  -12.3258638    
+ norm    5.86851314E-02
+ deltaNabla   8.49250704E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70386755E-02
+ Current UP_NUM =           13
+ number         173
+ Enegy is  -12.3263226    
+ norm    5.76998778E-02
+ deltaNabla   9.85253602E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70376325E-02
+ Current UP_NUM =           13
+ number         174
+ Enegy is  -12.3266726    
+ norm    5.67591824E-02
+ deltaNabla   9.40695405E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70368651E-02
+ Current UP_NUM =           13
+ number         175
+ Enegy is  -12.3269329    
+ norm    5.58617562E-02
+ deltaNabla   8.97426158E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70365745E-02
+ Current UP_NUM =           13
+ number         176
+ Enegy is  -12.3270302    
+ norm    5.50328121E-02
+ deltaNabla   8.28944147E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70350546E-02
+ Current UP_NUM =           13
+ number         177
+ Enegy is  -12.3275414    
+ norm    5.40874489E-02
+ deltaNabla   9.45363194E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70327598E-02
+ Current UP_NUM =           13
+ number         178
+ Enegy is  -12.3283157    
+ norm    5.30648045E-02
+ deltaNabla   1.02264434E-03
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70321861E-02
+ Current UP_NUM =           13
+ number         179
+ Enegy is  -12.3285084    
+ norm    5.22497483E-02
+ deltaNabla   8.15056264E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70320147E-02
+ Current UP_NUM =           13
+ number         180
+ Enegy is  -12.3285656    
+ norm    5.15027568E-02
+ deltaNabla   7.46991485E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70302936E-02
+ Current UP_NUM =           13
+ number         181
+ Enegy is  -12.3291454    
+ norm    5.05847149E-02
+ deltaNabla   9.18041915E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70280957E-02
+ Current UP_NUM =           13
+ number         182
+ Enegy is  -12.3298883    
+ norm    4.96238656E-02
+ deltaNabla   9.60849226E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70281255E-02
+ Current UP_NUM =           13
+ number         183
+ Enegy is  -12.3298769    
+ norm    4.89472114E-02
+ deltaNabla   6.76654279E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70271495E-02
+ Current UP_NUM =           13
+ number         184
+ Enegy is  -12.3302059    
+ norm    4.81566265E-02
+ deltaNabla   7.90584832E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70272315E-02
+ Current UP_NUM =           13
+ number         185
+ Enegy is  -12.3301783    
+ norm    4.75149639E-02
+ deltaNabla   6.41662627E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70265460E-02
+ Current UP_NUM =           13
+ number         186
+ Enegy is  -12.3304110    
+ norm    4.67870012E-02
+ deltaNabla   7.27962703E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70252720E-02
+ Current UP_NUM =           13
+ number         187
+ Enegy is  -12.3308382    
+ norm    4.60032746E-02
+ deltaNabla   7.83726573E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70247057E-02
+ Current UP_NUM =           13
+ number         188
+ Enegy is  -12.3310308    
+ norm    4.53222990E-02
+ deltaNabla   6.80975616E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70240873E-02
+ Current UP_NUM =           13
+ number         189
+ Enegy is  -12.3312397    
+ norm    4.46448624E-02
+ deltaNabla   6.77436590E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70231113E-02
+ Current UP_NUM =           13
+ number         190
+ Enegy is  -12.3315687    
+ norm    4.39333692E-02
+ deltaNabla   7.11493194E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70220086E-02
+ Current UP_NUM =           13
+ number         191
+ Enegy is  -12.3319387    
+ norm    4.31985594E-02
+ deltaNabla   7.34809786E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70206749E-02
+ Current UP_NUM =           13
+ number         192
+ Enegy is  -12.3323898    
+ norm    4.24414687E-02
+ deltaNabla   7.57090747E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70197883E-02
+ Current UP_NUM =           13
+ number         193
+ Enegy is  -12.3326893    
+ norm    4.17584330E-02
+ deltaNabla   6.83035702E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70193338E-02
+ Current UP_NUM =           13
+ number         194
+ Enegy is  -12.3328419    
+ norm    4.11490500E-02
+ deltaNabla   6.09382987E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70189390E-02
+ Current UP_NUM =           13
+ number         195
+ Enegy is  -12.3329754    
+ norm    4.05593291E-02
+ deltaNabla   5.89720905E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70191327E-02
+ Current UP_NUM =           13
+ number         196
+ Enegy is  -12.3329096    
+ norm    4.00724038E-02
+ deltaNabla   4.86925244E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70183951E-02
+ Current UP_NUM =           13
+ number         197
+ Enegy is  -12.3331566    
+ norm    3.94550301E-02
+ deltaNabla   6.17373735E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70182312E-02
+ Current UP_NUM =           13
+ number         198
+ Enegy is  -12.3332119    
+ norm    3.89353782E-02
+ deltaNabla   5.19651920E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70173073E-02
+ Current UP_NUM =           13
+ number         199
+ Enegy is  -12.3335247    
+ norm    3.83058749E-02
+ deltaNabla   6.29503280E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70176351E-02
+ Current UP_NUM =           13
+ number         200
+ Enegy is  -12.3334150    
+ norm    3.78936566E-02
+ deltaNabla   4.12218273E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70175830E-02
+ Current UP_NUM =           13
+ number         201
+ Enegy is  -12.3334312    
+ norm    3.74328084E-02
+ deltaNabla   4.60848212E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70175830E-02
+ Current UP_NUM =           13
+ number         202
+ Enegy is  -12.3334322    
+ norm    3.69905643E-02
+ deltaNabla   4.42244112E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70174935E-02
+ Current UP_NUM =           13
+ number         203
+ Enegy is  -12.3334618    
+ norm    3.65466774E-02
+ deltaNabla   4.43886966E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70178065E-02
+ Current UP_NUM =           13
+ number         204
+ Enegy is  -12.3333559    
+ norm    3.61865573E-02
+ deltaNabla   3.60120088E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70173743E-02
+ Current UP_NUM =           13
+ number         205
+ Enegy is  -12.3335009    
+ norm    3.57054844E-02
+ deltaNabla   4.81072813E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70169497E-02
+ Current UP_NUM =           13
+ number         206
+ Enegy is  -12.3336449    
+ norm    3.52341719E-02
+ deltaNabla   4.71312553E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70165995E-02
+ Current UP_NUM =           13
+ number         207
+ Enegy is  -12.3337641    
+ norm    3.47893201E-02
+ deltaNabla   4.44851816E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70158619E-02
+ Current UP_NUM =           13
+ number         208
+ Enegy is  -12.3340120    
+ norm    3.42776589E-02
+ deltaNabla   5.11661172E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70151913E-02
+ Current UP_NUM =           13
+ number         209
+ Enegy is  -12.3342390    
+ norm    3.37860845E-02
+ deltaNabla   4.91574407E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70148337E-02
+ Current UP_NUM =           13
+ number         210
+ Enegy is  -12.3343582    
+ norm    3.33601348E-02
+ deltaNabla   4.25949693E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70145282E-02
+ Current UP_NUM =           13
+ number         211
+ Enegy is  -12.3344622    
+ norm    3.29517983E-02
+ deltaNabla   4.08336520E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70147070E-02
+ Current UP_NUM =           13
+ number         212
+ Enegy is  -12.3344002    
+ norm    3.26500945E-02
+ deltaNabla   3.01703811E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70139098E-02
+ Current UP_NUM =           13
+ number         213
+ Enegy is  -12.3346691    
+ norm    3.21682282E-02
+ deltaNabla   4.81866300E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70137608E-02
+ Current UP_NUM =           13
+ number         214
+ Enegy is  -12.3347206    
+ norm    3.18176672E-02
+ deltaNabla   3.50560993E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70144388E-02
+ Current UP_NUM =           13
+ number         215
+ Enegy is  -12.3344927    
+ norm    3.16437595E-02
+ deltaNabla   1.73907727E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70149082E-02
+ Current UP_NUM =           13
+ number         216
+ Enegy is  -12.3343325    
+ norm    3.14468034E-02
+ deltaNabla   1.96956098E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70151541E-02
+ Current UP_NUM =           13
+ number         217
+ Enegy is  -12.3342514    
+ norm    3.12108789E-02
+ deltaNabla   2.35924497E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70143643E-02
+ Current UP_NUM =           13
+ number         218
+ Enegy is  -12.3345175    
+ norm    3.07497624E-02
+ deltaNabla   4.61116433E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70140514E-02
+ Current UP_NUM =           13
+ number         219
+ Enegy is  -12.3346214    
+ norm    3.04031149E-02
+ deltaNabla   3.46647575E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70134255E-02
+ Current UP_NUM =           13
+ number         220
+ Enegy is  -12.3348331    
+ norm    2.99925152E-02
+ deltaNabla   4.10599634E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70126805E-02
+ Current UP_NUM =           13
+ number         221
+ Enegy is  -12.3350859    
+ norm    2.95589231E-02
+ deltaNabla   4.33592126E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70124197E-02
+ Current UP_NUM =           13
+ number         222
+ Enegy is  -12.3351717    
+ norm    2.92405523E-02
+ deltaNabla   3.18370759E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70126954E-02
+ Current UP_NUM =           13
+ number         223
+ Enegy is  -12.3350792    
+ norm    2.90496387E-02
+ deltaNabla   1.90913677E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70122185E-02
+ Current UP_NUM =           13
+ number         224
+ Enegy is  -12.3352404    
+ norm    2.86957901E-02
+ deltaNabla   3.53848562E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70125613E-02
+ Current UP_NUM =           13
+ number         225
+ Enegy is  -12.3351250    
+ norm    2.85368543E-02
+ deltaNabla   1.58935785E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70125836E-02
+ Current UP_NUM =           13
+ number         226
+ Enegy is  -12.3351164    
+ norm    2.83114146E-02
+ deltaNabla   2.25439668E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70134106E-02
+ Current UP_NUM =           13
+ number         227
+ Enegy is  -12.3348379    
+ norm    2.82849781E-02
+ deltaNabla   2.64365226E-05
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70132840E-02
+ Current UP_NUM =           13
+ number         228
+ Enegy is  -12.3348808    
+ norm    2.80387253E-02
+ deltaNabla   2.46252865E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70132765E-02
+ Current UP_NUM =           13
+ number         229
+ Enegy is  -12.3348846    
+ norm    2.78258715E-02
+ deltaNabla   2.12853774E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70133212E-02
+ Current UP_NUM =           13
+ number         230
+ Enegy is  -12.3348684    
+ norm    2.76348460E-02
+ deltaNabla   1.91025436E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70129859E-02
+ Current UP_NUM =           13
+ number         231
+ Enegy is  -12.3349810    
+ norm    2.73538157E-02
+ deltaNabla   2.81030312E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70129040E-02
+ Current UP_NUM =           13
+ number         232
+ Enegy is  -12.3350105    
+ norm    2.71408446E-02
+ deltaNabla   2.12971121E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70130605E-02
+ Current UP_NUM =           13
+ number         233
+ Enegy is  -12.3349571    
+ norm    2.69967802E-02
+ deltaNabla   1.44064426E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70129785E-02
+ Current UP_NUM =           13
+ number         234
+ Enegy is  -12.3349838    
+ norm    2.67979596E-02
+ deltaNabla   1.98820606E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70126954E-02
+ Current UP_NUM =           13
+ number         235
+ Enegy is  -12.3350801    
+ norm    2.65510827E-02
+ deltaNabla   2.46876851E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70120770E-02
+ Current UP_NUM =           13
+ number         236
+ Enegy is  -12.3352890    
+ norm    2.62219496E-02
+ deltaNabla   3.29133123E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70120695E-02
+ Current UP_NUM =           13
+ number         237
+ Enegy is  -12.3352900    
+ norm    2.60557476E-02
+ deltaNabla   1.66201964E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70122781E-02
+ Current UP_NUM =           13
+ number         238
+ Enegy is  -12.3352203    
+ norm    2.59507149E-02
+ deltaNabla   1.05032697E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70124793E-02
+ Current UP_NUM =           13
+ number         239
+ Enegy is  -12.3351526    
+ norm    2.58502029E-02
+ deltaNabla   1.00512058E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70122409E-02
+ Current UP_NUM =           13
+ number         240
+ Enegy is  -12.3352318    
+ norm    2.56399084E-02
+ deltaNabla   2.10294500E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70122930E-02
+ Current UP_NUM =           13
+ number         241
+ Enegy is  -12.3352165    
+ norm    2.55080070E-02
+ deltaNabla   1.31901354E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70123452E-02
+ Current UP_NUM =           13
+ number         242
+ Enegy is  -12.3351984    
+ norm    2.53831819E-02
+ deltaNabla   1.24825165E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70117268E-02
+ Current UP_NUM =           13
+ number         243
+ Enegy is  -12.3354063    
+ norm    2.50806976E-02
+ deltaNabla   3.02484259E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70111158E-02
+ Current UP_NUM =           13
+ number         244
+ Enegy is  -12.3356113    
+ norm    2.47840546E-02
+ deltaNabla   2.96643004E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70114884E-02
+ Current UP_NUM =           13
+ number         245
+ Enegy is  -12.3354874    
+ norm    2.47569773E-02
+ deltaNabla   2.70772725E-05
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70113841E-02
+ Current UP_NUM =           13
+ number         246
+ Enegy is  -12.3355227    
+ norm    2.46059336E-02
+ deltaNabla   1.51043758E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70110711E-02
+ Current UP_NUM =           13
+ number         247
+ Enegy is  -12.3356276    
+ norm    2.44009439E-02
+ deltaNabla   2.04989687E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70112351E-02
+ Current UP_NUM =           13
+ number         248
+ Enegy is  -12.3355722    
+ norm    2.43302509E-02
+ deltaNabla   7.06929713E-05
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70112425E-02
+ Current UP_NUM =           13
+ number         249
+ Enegy is  -12.3355684    
+ norm    2.42209975E-02
+ deltaNabla   1.09253451E-04
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70115778E-02
+ Current UP_NUM =           13
+ number         250
+ Enegy is  -12.3354559    
+ norm    2.42067836E-02
+ deltaNabla   1.42138451E-05
+ alpha:   2.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.70120397E-02
+ Current UP_NUM =           13
+ number         251
+ Enegy is  -12.3353004    
+ norm    2.42331270E-02
+ deltaNabla  -2.63433903E-05
+ alpha:   1.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   3.85059044E-02
+ Current UP_NUM =           13
+ number         252
+ Enegy is  -12.3353786    
+ norm    2.40663979E-02
+ deltaNabla   1.66729093E-04
+ alpha:   1.0000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   3.85069773E-02
+ Current UP_NUM =           13
+ number         253
+ Enegy is  -12.3346558    
+ norm    2.46341899E-02
+ deltaNabla  -5.67791983E-04
+ alpha:  0.50000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   1.92534197E-02
+ Current UP_NUM =           13
+ number         254
+ Enegy is  -12.3347483    
+ norm    2.45083459E-02
+ deltaNabla   1.25844032E-04
+ alpha:  0.50000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   1.92536153E-02
+ Current UP_NUM =           13
+ number         255
+ Enegy is  -12.3344831    
+ norm    2.47125700E-02
+ deltaNabla  -2.04224139E-04
+ alpha:  0.25000000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   9.62683652E-03
+ Current UP_NUM =           13
+ number         256
+ Enegy is  -12.3344059    
+ norm    2.47566197E-02
+ deltaNabla  -4.40496951E-05
+ alpha:  0.12500000000000000     
+ 
+ debugParsent:   2.00583005    
+ attenuation   4.81350720E-03
+ Current UP_NUM =           13
+ number         257
+ Enegy is  -12.3339272    
+ norm    2.51597352E-02
+ deltaNabla  -4.03115526E-04
+ alpha:   6.2500000000000000E-002
+ 
+ debugParsent:   2.00583005    
+ attenuation   2.40677455E-03
+ Current UP_NUM =           13
+ number         258
+ Enegy is  -12.3337011    
+ norm    2.53511798E-02
+ deltaNabla  -1.91444531E-04
+ alpha:   3.1250000000000000E-002
+ 
+ debugParsent:   2.00583005    
+ attenuation   1.20338821E-03
+ Current UP_NUM =           13
+ number         259
+ Enegy is  -12.3336802    
+ norm    2.53668893E-02
+ deltaNabla  -1.57095492E-05
+ alpha:   1.5625000000000000E-002
+ 
+ debugParsent:   2.00583005    
+ attenuation   6.01694512E-04
+ Current UP_NUM =           13
+ number         260
+ Enegy is  -12.3336639    
+ norm    2.53795572E-02
+ deltaNabla  -1.26678497E-05
+ alpha:   7.8125000000000000E-003
+ 
+ debugParsent:   2.00583005    
+ attenuation   3.00847343E-04
+ Current UP_NUM =           13
+ number         261
+ Enegy is  -12.3336544    
+ norm    2.53873020E-02
+ deltaNabla  -7.74487853E-06
+ alpha:   3.9062500000000000E-003
+ 
+ debugParsent:   2.00583005    
+ attenuation   1.50423599E-04
+ Current UP_NUM =           13
+ number         262
+ Enegy is  -12.3336668    
+ norm    2.53761224E-02
+ deltaNabla   1.11795962E-05
+ alpha:   3.9062500000000000E-003
+ 
+ debugParsent:   2.00583005    
+ attenuation   1.50423584E-04
+ Current UP_NUM =           13
+ number         263
+ Enegy is  -12.3336706    
+ norm    2.53725816E-02
+ deltaNabla   3.54088843E-06
+ alpha:   3.9062500000000000E-003
+ 
+ debugParsent:   2.00583005    
+ attenuation   1.50423570E-04
+ Current UP_NUM =           13
+ number         264
+ Enegy is  -12.3336716    
+ norm    2.53716055E-02
+ deltaNabla   9.76026058E-07
+ alpha:   3.9062500000000000E-003
+ 
+ debugParsent:   2.00583005    
+ attenuation   1.50423613E-04
+ Current UP_NUM =           13
+ number         265
+ Enegy is  -12.3336658    
+ norm    2.53764838E-02
+ deltaNabla  -4.87826765E-06
+ alpha:   1.9531250000000000E-003
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.52117921E-05
+ Current UP_NUM =           13
+ number         266
+ Enegy is  -12.3336706    
+ norm    2.53721122E-02
+ deltaNabla   4.37162817E-06
+ alpha:   1.9531250000000000E-003
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.52117994E-05
+ Current UP_NUM =           13
+ number         267
+ Enegy is  -12.3336687    
+ norm    2.53736880E-02
+ deltaNabla  -1.57579780E-06
+ alpha:   9.7656250000000000E-004
+ 
+ debugParsent:   2.00583005    
+ attenuation   3.76058924E-05
+ Current UP_NUM =           13
+ number         268
+ Enegy is  -12.3336716    
+ norm    2.53711008E-02
+ deltaNabla   2.58721411E-06
+ alpha:   9.7656250000000000E-004
+ 
+ debugParsent:   2.00583005    
+ attenuation   3.76058997E-05
+ Current UP_NUM =           13
+ number         269
+ Enegy is  -12.3336678    
+ norm    2.53744330E-02
+ deltaNabla  -3.33227217E-06
+ alpha:   4.8828125000000000E-004
+ 
+ debugParsent:   2.00583005    
+ attenuation   1.88029517E-05
+ Current UP_NUM =           13
+ number         270
+ Enegy is  -12.3336649    
+ norm    2.53768843E-02
+ deltaNabla  -2.45124102E-06
+ alpha:   2.4414062500000000E-004
+ 
+ debugParsent:   2.00583005    
+ attenuation   9.40147675E-06
+ Current UP_NUM =           13
+ number         271
+ Enegy is  -12.3336630    
+ norm    2.53785662E-02
+ deltaNabla  -1.68196857E-06
+ alpha:   1.2207031250000000E-004
+ 
+ debugParsent:   2.00583005    
+ attenuation   4.70073837E-06
+ Current UP_NUM =           13
+ number         272
+ Enegy is  -12.3336639    
+ norm    2.53776535E-02
+ deltaNabla   9.12696123E-07
+ alpha:   1.2207031250000000E-004
+ 
+ debugParsent:   2.00583005    
+ attenuation   4.70073792E-06
+ Current UP_NUM =           13
+ number         273
+ Enegy is  -12.3336658    
+ norm    2.53759976E-02
+ deltaNabla   1.65589154E-06
+ alpha:   1.2207031250000000E-004
+ 
+ debugParsent:   2.00583005    
+ attenuation   4.70073792E-06
+ Current UP_NUM =           13
+ number         274
+ Enegy is  -12.3336658    
+ norm    2.53760163E-02
+ deltaNabla  -1.86264515E-08
+ alpha:   6.1035156250000000E-005
+ 
+ debugParsent:   2.00583005    
+ attenuation   2.35036896E-06
+ Current UP_NUM =           13
+ number         275
+ Enegy is  -12.3336658    
+ norm    2.53759921E-02
+ deltaNabla   2.42143869E-08
+ alpha:   6.1035156250000000E-005
+ 
+ debugParsent:   2.00583005    
+ attenuation   2.35036919E-06
+ Current UP_NUM =           13
+ number         276
+ Enegy is  -12.3336639    
+ norm    2.53776442E-02
+ deltaNabla  -1.65216625E-06
+ alpha:   3.0517578125000000E-005
+ 
+ debugParsent:   2.00583005    
+ attenuation   1.17518459E-06
+ Current UP_NUM =           13
+ number         277
+ Enegy is  -12.3336639    
+ norm    2.53776629E-02
+ deltaNabla  -1.86264515E-08
+ alpha:   1.5258789062500000E-005
+ 
+ debugParsent:   2.00583005    
+ attenuation   5.87592297E-07
+ Current UP_NUM =           13
+ number         278
+ Enegy is  -12.3336639    
+ norm    2.53776498E-02
+ deltaNabla   1.30385160E-08
+ alpha:   1.5258789062500000E-005
+ 
+ debugParsent:   2.00583005    
+ attenuation   5.87592297E-07
+ Current UP_NUM =           13
+ number         279
+ Enegy is  -12.3336639    
+ norm    2.53776498E-02
+ deltaNabla   0.00000000    
+ alpha:   7.6293945312500000E-006
+ 
+ debugParsent:   2.00583005    
+ attenuation   2.93796148E-07
+ Current UP_NUM =           13
+ number         280
+ Enegy is  -12.3336639    
+ norm    2.53776573E-02
+ deltaNabla  -7.45058060E-09
+ alpha:   3.8146972656250000E-006
+ 
+ debugParsent:   2.00583005    
+ attenuation   1.46898074E-07
+ Current UP_NUM =           13
+ number         281
+ Enegy is  -12.3336639    
+ norm    2.53776517E-02
+ deltaNabla   5.58793545E-09
+ alpha:   1.9073486328125000E-006
+ 
+ debugParsent:   2.00583005    
+ attenuation   7.34490371E-08
+ Current UP_NUM =           13
+ number         282
+ Enegy is  -12.3336639    
+ norm    2.53776517E-02
+ deltaNabla   0.00000000    
+ alpha:   9.5367431640625000E-007
+ 
+ debugParsent:   2.00583005    
+ attenuation   3.67245185E-08
+ Current UP_NUM =           13
+ number         283
+ Enegy is  -12.3336639    
+ norm    2.53776517E-02
+ deltaNabla   0.00000000    
+ alpha:   4.7683715820312500E-007
+ 
+ debugParsent:   2.00583005    
+ attenuation   1.83622593E-08
+ Current UP_NUM =           13
+ number         284
+ Enegy is  -12.3336639    
+ norm    2.53776517E-02
+ deltaNabla   0.00000000    
+ alpha:   2.3841857910156250E-007
+ 
+ debugParsent:   2.00583005    
+ attenuation   9.18112963E-09
+ Current UP_NUM =           13
+ number         285
+ Enegy is  -12.3336639    
+ norm    2.53776517E-02
+ deltaNabla   0.00000000    
+ alpha:   1.1920928955078125E-007
+ 
+ debugParsent:   2.00583005    
+ attenuation   4.59056482E-09
+ Current UP_NUM =           13
+ number         286
+ Enegy is  -12.3336639    
+ norm    2.53776517E-02
+ deltaNabla   0.00000000    
+ alpha:   5.9604644775390625E-008
+         286
+ enegys:   2.95628004E+35   7.00649232E-45   0.00000000       0.00000000       1.21912926E+19   2.50578047E-09   936004608.       5.52086489E+31   1.35910634E-19   1.35631564E-19   1.35631564E-19   1.35631564E-19  -12.3336639       1.35631564E-19   1.35631564E-19   1.35631564E-19   1.35631564E-19   1.35631564E-19   1.35631564E-19   1.35631564E-19   1.35631564E-19   1.35631564E-19   1.35631564E-19   1.35631564E-19   1.35631564E-19   1.35631564E-19   1.35631564E-19
+ start SQ
+            (0.160695344,0.00000000)       (-7.965668291E-02,0.00000000)       (-7.920702547E-02,0.00000000)       (-7.967294008E-02,0.00000000)            (0.161478192,0.00000000)       (-8.083093166E-02,0.00000000)       (-7.919778675E-02,0.00000000)       (-8.082156628E-02,0.00000000)            (0.161626652,0.00000000)
+      (0.242396310,-5.603674799E-05)
+ passed

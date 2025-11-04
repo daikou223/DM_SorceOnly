@@ -4,44 +4,42 @@ program baseEnegy
 
 
     !可変部
-    real,parameter::J =1.0,D = 0.1,accuracy = 1e-5
+    real,parameter::J =1,D = 0.5,accuracy = 1e-5,DebugP = 9
     integer,parameter::maxSearch = 1
+    integer,parameter::startN = 12,endN = 27
+    integer,parameter::startVec = 1
 
     !非可変部
     integer::N
     integer::bond_Num 
 
     !非可変部-file
-    character(len = 100)::inputPath,outputPath,uniqVecPath,statePath,vectorPath,SQFilePath
-    character(len = 100)::tmpChar,tmpRead1,tmpRead2,tmpRead,ReadChash
+    character(len = 100)::inputPath,statePath,vectorPath,SQFilePath
+    character(len = 100)::tmpChar,tmpRead1
     character(len = 10)::vectors(maxSearch,2,2)
     integer:: t1,t2,t3,t4,beforeSite,afterSite,mod
-    character(len=50) :: strN, strJ, strD, strU
-    logical::fileExists
+    character(len=50) :: strN, strJ, strD
 
     !非可変部-main
     integer,allocatable::states(:)
     integer,allocatable::Bonds(:,:)
-    integer::ALL_STATE_NUM,valInd
-    real::val,vecDataNorm
+    integer::ALL_STATE_NUM
+    real::vecDataNorm
     integer:: restStatesNum
-    integer, allocatable :: combList(:),restStates(:)
-    complex, allocatable::newState(:),vecData(:)
-    complex,allocatable::ret_hamil(:),initData(:)
+    integer, allocatable :: restStates(:)
+    complex(8), allocatable::vecData(:)
     real,allocatable::railyDivs(:),vals(:)
 
     !非可変部-raily
     integer,parameter::maxloops = 3000
     integer::railyLoop,restStatesInd
-    complex,allocatable::newVecData(:),beforeNablas(:),beforeNabla
+    complex(8),allocatable::newVecData(:),beforeNablas(:)
     integer::maxSite,minSite,attenuCount
-    integer::minStateInd,maxStateInd,predictStateInd
     integer::stateInd,fripStateInd
-    real::railyDiv,nablaRNorm,nextVecDataNorm,attenuation,innerRate,beta,beforeRaily
-    real(8)::betaNorm,TargetEnegy
+    real::railyDiv,nablaRNorm,nextVecDataNorm,attenuation,beforeRaily,beforeNabla
+    real(8)::TargetEnegy,alpha
     integer:: state, fripState, maxMask, minMask, restMask
-    integer(8):: maxMask_, minMask_, restMask_
-    integer::mask,key,upperUseKey,beforeLoop
+    integer::mask,key,upperUseKey
 
     !非可変部-乱数
     real :: a,b,rand
@@ -58,14 +56,11 @@ program baseEnegy
        1027339630, 1006583862, 690409966, 631407572, 537654983, 158950028, 566370613, 628623012, 412664663]
 
     !非可変部-tmp変数
-    integer::tmpnCr,tmpBeforeStatesCounter,tmpStatesCounter
+    integer::tmpBeforeStatesCounter,tmpStatesCounter
     integer,allocatable::tmpStates(:,:),tmpBeforeStates(:,:)
 
     !非可変部-loop
     integer::l1,l2,l3,UP_NUM,DOWN_NUM,vecInd,bondInd,tmpBeforeStatesInd
-
-    !非可変部-time
-    integer :: start_count, end_count, rate, count_max
 
     !非可変部-debug
     integer::testnum,beforeInd,afterInd
@@ -73,17 +68,16 @@ program baseEnegy
 
     !非可変部-SQ
     integer,allocatable :: cellGroup(:,:)
-    real(8) :: SQ(3,3),sqs(10),tmpSq
+    real(8) :: enegys(10)
     integer :: cell1,cell2,cell3,GroupInd
     integer :: cellI,cellJ,siteA,siteB
     integer :: asite,bsite
-    real(8) :: x(3),y(3),xNorm,yNorm,maxSQ,z(3)
-    double precision :: w(3), work(9)
-    integer :: lwork, info
+    real(8) :: xNorm,yNorm
+    complex(8)::SqDiv,x(3),y(3),SQ(3,3),sqs(10),tmpsq
 
     !処理はじめ**************************************
     !周期境界条件List.txtから取得
-    do N = 21,21,3
+    do N = startN,endN,3
         allocate(idToInd(0:2**(N-2)-1))
         bond_Num = 2*N
         allocate(vals(N))
@@ -92,8 +86,7 @@ program baseEnegy
         allocate(Bonds(bond_Num,3))
         print *,N," start"
         write(tmpChar,'(I2)') N
-        UP_NUM = N/2
-        inputPath = "./input/N" // trim(adjustl(tmpchar)) // "/!List.txt"
+        inputPath = "./Q0input/N" // trim(adjustl(tmpchar)) // "/List.txt"
         open(unit=10, file=inputPath, status="old")
             do vecInd = 1,maxSearch
                 read(10,'(A)') tmpRead1
@@ -105,15 +98,15 @@ program baseEnegy
             end do
         close(10)
         !上記で取得できたものうちいい周期境界に対して計算を行う
-        do vecInd = 1,maxSearch
-            call system_clock(start_count, rate, count_max)
+        do vecInd = startVec,maxSearch
+            print *,vectors(vecInd,:,:)
             !結合の状態を取得
             vectorPath = "(" // trim(adjustl(vectors(vecInd,1,1))) // &
                         "," // trim(adjustl(vectors(vecInd,1,2))) // &
                         ")_(" // trim(adjustl(vectors(vecInd,2,1))) // &
                         "," // trim(adjustl(vectors(vecInd,2,2))) // &
                         ")" // "_N" // trim(adjustl(tmpchar)) // ".txt"
-            statePath = "./input/N" // trim(adjustl(tmpchar)) // &
+            statePath = "./Q0input/N" // trim(adjustl(tmpchar)) // &
                         "/" // vectorPath 
             if(allocated(cellGroup))deallocate(cellGroup)
             allocate(cellGroup(N/3,3))
@@ -144,6 +137,7 @@ program baseEnegy
                     nCr(l1,l2) = nCr(l1-1,l2-1) + nCr(l1-1,l2)
                 end do
             end do
+            UP_NUM = N/2
             print *,"UP_NUM = ",UP_NUM
             DOWN_NUM = N-UP_NUM
             !ベクトルの大きさを作る
@@ -255,11 +249,10 @@ program baseEnegy
             vecData = vecData/sqrt(vecdataNorm)
             print *,"start raily"
             !レイリー商反復
-            allocate(beforeNablas(ALL_STATE_NUM))
-            beforeNablas(:) = 0
             attenuCount = 1
             beforeRaily = 1000
             TargetEnegy = -J*N/2.0+N*(J**2+D**2)**0.5 
+            alpha = 2.0
             do railyLoop = 1,maxLoops
                 newVecData = (J/4.0) * bond_Num * vecData
                 do bondInd = 1,bond_Num
@@ -329,23 +322,37 @@ program baseEnegy
                     nablaRNorm = nablaRNorm + abs(newVecData(l1)-railyDiv*vecData(l1))**2
                 end Do
                 nablaRNorm = sqrt(nablaRNorm)
-                attenuation = 1.0/((TargetEnegy*(max(-log10(nablaRNorm),1.0)))-railyDiv)
-                if(nablaRNorm < 0.001)then
-                    print*,(railyDiv)
-                    print*,(railyLoop)
-                    railydivs(UP_NUM) = railyDiv
-                    exit
+                attenuation = alpha/(TargetEnegy-railyDiv)
+                if(beforeNabla-nablaRNorm < 1e-8 .and. railyLoop /= 1 .and. nablaRNorm < 0.01*N)then
+                    alpha = alpha *0.98
                 end if
-                call random_number(rand) 
-                if(rand < ALL_STATE_NUM/(10.0**7.0) .or. railyLoop == 1)then
+                if(alpha < accuracy)then
                     print *,""
-                    print *,"debugParsent:",ALL_STATE_NUM/(10.0**7.0)
+                    print *,"debugParsent:",ALL_STATE_NUM/(10.0**DebugP)
                     print *,"attenuation",attenuation
                     print *,"Current UP_NUM = ",UP_NUM
                     print *,"number",railyLoop
                     print *,"Enegy is",railyDiv
                     print *,"norm ",nablaRNorm
+                    print *,"deltaNabla",beforeNabla-nablaRNorm
+                    print *,"alpha:",alpha
+                    railydivs(UP_NUM) = railyDiv
+                    exit
+                end if
+                call random_number(rand) 
+                if(rand < ALL_STATE_NUM/(10.0**DebugP) .or. railyLoop == 1)then
+                    print *,""
+                    print *,"N:",N," J:",J," D:",D
+                    print *,"debugParsent:",ALL_STATE_NUM/(10.0**DebugP)
+                    print *,"attenuation",attenuation
+                    print *,"Current UP_NUM = ",UP_NUM
+                    print *,"number",railyLoop
+                    print *,"Enegy is",railyDiv
+                    print *,"norm ",nablaRNorm
+                    print *,"deltaNabla",beforeNabla-nablaRNorm
+                    print *,"alpha:",alpha
                 end if 
+                beforeNabla = nablaRNorm
                 !ベクトルを更新し正規化
                 nextVecDataNorm = 0
                 do l1 = 1,ALL_STATE_NUM
@@ -360,20 +367,17 @@ program baseEnegy
             print *,railyLoop
             railyDivs(UP_NUM) = railyDiv
         end do
+        enegys(N/3) = railyDiv
         print *,"enegys:",railyDivs
         write(tmpChar,'(I2)') N
         write(strJ,'(F6.3)') J
         write(strD,'(F6.3)') D
-        uniqVecPath = "./output/N" // trim(adjustl(tmpChar)) // &
-            "D"//trim(adjustl(strD))// &
-            "J"//trim(adjustl(strj))// &
-            "vectorResult.txt"
-        open(unit=10, file=uniqVecPath, status="replace", action="write")
-        do L2 = 1,ALL_STATE_NUM
-            write(10, '(F19.16,",",F19.16)') REAL(vecData(L2)),IMAG(vecData(L2))
-        end do
         print *,"start SQ"
         SQ(:,:) = 0
+        print *,cellGroup(:,1)
+        print *,cellGroup(:,2)
+        print *,cellGroup(:,3)
+        tmpsq = 0
         do siteA = 1,3
             do siteB = 1,3
                 do cellI = 1,N/3
@@ -430,14 +434,20 @@ program baseEnegy
                                 if(stateInd > ALL_STATE_NUM .or. fripStateInd > ALL_STATE_NUM)then
                                  print*,"invaild State"
                                 end if
-                                sq(siteA,siteB) = sq(siteA,siteB) + 6.0d0/(dble(N)**2) *&
-                                (conjg(vecData(stateInd)) * vecData(fripStateInd)+conjg(vecData(fripStateInd)) * vecData(stateInd))
+                                tmpsq =  tmpsq + 6.0d0/(dble(N)**2) *(conjg(vecData(stateInd)) *&
+                                 vecData(fripStateInd)+conjg(vecData(fripStateInd)) * vecData(stateInd))
+                                if(REAL(tmpsq) *100 > REAL(sq(siteA,siteB)))then
+                                    sq(siteA,siteB) = sq(siteA,siteB) +tmpsq
+                                tmpsq = 0
+                                end if
                             end do 
                         else if(asite == bsite) then
                             sq(siteA,siteB) = sq(siteA,siteB) + 6.0d0/(dble(N)**2)
                         end if
                     end do
                 end do
+                sq(siteA,siteB) = sq(siteA,siteB) +tmpsq
+                tmpsq = 0
             end do
         end do
         print *,SQ
@@ -460,13 +470,13 @@ program baseEnegy
                     y(l2) = y(l2) + SQ(l2,l3)*x(l3)
                 end do
             end do
-            railyDiv = 0
+            SqDiv = 0
             do l2 = 1,3
-                railyDiv = railyDiv + x(l2)*y(l2)
+                SqDiv = SqDiv + x(l2)*y(l2)
             end do       
             do l2 = 1,3
-                yNorm = (y(l2)-railyDiv*x(l2))*(y(l2)-railyDiv*x(l2))
-                x(l2) = x(l2) +attenuation*(y(l2)-railyDiv*x(l2))
+                yNorm = (y(l2)-SqDiv*x(l2))*(y(l2)-SqDiv*x(l2))
+                x(l2) = x(l2) +attenuation*(y(l2)-SqDiv*x(l2))
             end do
             yNorm = sqrt(yNorm)
             if(yNorm <= 0.00001)then
@@ -477,8 +487,8 @@ program baseEnegy
             x(2) = x(2)/xNorm
             x(3) = x(3)/xNorm
         end do
-        print*,railyDiv
-        SQs(N/3) = railyDiv
+        print*,SqDiv
+        SQs(N/3) = SqDiv
         if (allocated(vals))      deallocate(vals)
         if (allocated(railyDivs)) deallocate(railyDivs)
         if (allocated(nCr))       deallocate(nCr)
@@ -486,14 +496,18 @@ program baseEnegy
         if (allocated(Bonds))     deallocate(Bonds)
         if (allocated(beforeNablas))     deallocate(beforeNablas)
     end do
-    SQFilePath ="./output/" // &
+    SQFilePath ="./Q0output/" // &
     "D" // trim(adjustl(strD)) //&
     "J" // trim(adjustl(strJ)) //&
     "SQ.txt"
     open(unit=10, file=SQFilePath, status="replace", action="write")
         do l1 = 1,10
-            write(10,'(F19.16)') sqs(l1)
+            write(10,'(F19.16)') enegys(l1)
+        end do
+        do l1 = 1,10
+            write(10,'(F19.16)') REAL(sqs(l1))
         end do
     close(10)
     print *,"passed"
+
 end program baseEnegy
